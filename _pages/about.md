@@ -23,7 +23,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a first-year PhD student at [UC Berkeley](https://www.berkeley.edu/), advised by Prof. [Henry Corrigan-Gibbs](https://people.eecs.berkeley.edu/~henrycg/).
+Hello! My name is Shinwon Lee. I am a first-year PhD student at [UC Berkeley](https://www.berkeley.edu/), advised by Prof. [Henry Corrigan-Gibbs](https://people.eecs.berkeley.edu/~henrycg/).
 
 I hope to build a more secure and trustworthy world through cryptography.
 To this end, my research focuses on privacy-enhancing technologies, including **private information retrieval**, **fully homomorphic encryption**, and **lattice-based cryptography**.
